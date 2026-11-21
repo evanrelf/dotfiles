@@ -71,6 +71,7 @@ in
       python3Packages.editorconfig
       reach
       ripgrep
+      roc
       rustup
       samply
       sd
