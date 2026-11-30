@@ -137,8 +137,6 @@
             sources = {
               better-haskell-kak = inputs.better-haskell-kak.outPath;
               byline-kak = inputs.byline-kak.outPath;
-              locus-kak = inputs.locus-kak.outPath;
-              open-github-kak = inputs.open-github-kak.outPath;
             };
           in
           pkgs.wrapKakoune pkgs.kakoune-unwrapped {

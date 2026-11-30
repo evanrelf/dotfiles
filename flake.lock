@@ -299,22 +299,6 @@
         "type": "github"
       }
     },
-    "locus-kak": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1784570939,
-        "narHash": "sha256-Lueq1Fecq1cbMF4jIA5vbgR/4OqgA/p2+bXFkLv7X24=",
-        "owner": "evanrelf",
-        "repo": "locus.kak",
-        "rev": "5822760b3ba55444b626c3b578c7453d9291a90e",
-        "type": "github"
-      },
-      "original": {
-        "owner": "evanrelf",
-        "repo": "locus.kak",
-        "type": "github"
-      }
-    },
     "naersk": {
       "inputs": {
         "fenix": "fenix_2",
@@ -404,22 +388,6 @@
         "type": "github"
       }
     },
-    "open-github-kak": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1756399094,
-        "narHash": "sha256-jO8eXXG/otxTx9uPms5HmP6WCzaOaqjH62pRsdXM9js=",
-        "owner": "evanrelf",
-        "repo": "open-github.kak",
-        "rev": "68d8b185f1d203ed667789389717f14015ddd354",
-        "type": "github"
-      },
-      "original": {
-        "owner": "evanrelf",
-        "repo": "open-github.kak",
-        "type": "github"
-      }
-    },
     "pancase": {
       "flake": false,
       "locked": {
@@ -480,12 +448,10 @@
         "import-tree": "import-tree",
         "indigo": "indigo",
         "llm-agents": "llm-agents",
-        "locus-kak": "locus-kak",
         "naersk": "naersk",
         "nix-darwin": "nix-darwin",
         "nixpkgs": "nixpkgs_2",
         "nixpkgs-master": "nixpkgs-master",
-        "open-github-kak": "open-github-kak",
         "pancase": "pancase",
         "reach": "reach",
         "rex": "rex",

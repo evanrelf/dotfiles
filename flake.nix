@@ -45,8 +45,6 @@
     # My Kakoune plugins
     better-haskell-kak = { url = "github:evanrelf/better-haskell.kak"; flake = false; };
     byline-kak = { url = "github:evanrelf/byline.kak"; flake = false; };
-    locus-kak = { url = "github:evanrelf/locus.kak"; flake = false; };
-    open-github-kak = { url = "github:evanrelf/open-github.kak"; flake = false; };
   };
 
   outputs = inputs:

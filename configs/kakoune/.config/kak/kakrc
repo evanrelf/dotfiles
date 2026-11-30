@@ -452,7 +452,7 @@ define-command -hidden select-word-if-reduced %{ evaluate-commands %sh{
 map global "normal" "#" ": comment-line<ret>"
 map global "normal" "<a-#>" ": comment-block<ret>"
 
-# Discard selection upon entering insert mode (diet evanrelf/reselect.kak)
+# Discard selection upon entering insert mode
 map global "normal" "i" ";i"
 map global "normal" "a" ";li"
 
@@ -634,10 +634,6 @@ add-highlighter shared/jj-description/comment region '^JJ:' '$' fill comment
 ################################################################################
 # TODO
 ################################################################################
-
-# TODO: Fix `evanrelf/locus.kak` bugs on newer versions of Kakoune, drop this
-# jank DIY subset.
-# require-module locus
 
 # Line and optional column: path/to/file:line[:column][:]
 hook global WinDisplay (?<file>[^:]*?):(?<line>\d+)(?::(?<column>\d+))?:?$ %{
