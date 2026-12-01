@@ -1,0 +1,11 @@
+#!/usr/bin/env janet
+
+(def me
+  {:first_name "Evan"
+   :last_name "Relf"})
+
+(defn greet [name]
+  (print (string "Hello, " name "!")))
+
+(defn main [&]
+  (greet (me :first_name)))
