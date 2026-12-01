@@ -165,12 +165,6 @@ in
   home.file.".config/nvim".source =
     mutable "configs/neovim/.config/nvim";
 
-  home.file.".pi/agent/keybindings.json".source =
-    mutable "configs/pi/.pi/agent/keybindings.json";
-
-  home.file.".pi/agent/themes".source =
-    mutable "configs/pi/.pi/agent/themes";
-
   home.file.".config/rex/init.lua".source =
     mutable "configs/rex/.config/rex/init.lua";
 
