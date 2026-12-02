@@ -162,17 +162,7 @@
           };
 
         roc =
-          # NOTE: `roc version` displays the wrong version number.
-          pkgs-master.roc.overrideAttrs (attrs: {
-            version = "0.1.0";
-            src = pkgs.fetchFromGitHub {
-              owner = "roc-lang";
-              repo = "roc";
-              tag = "0.1.0";
-              hash = "sha256-eYy8v4RcU7+yzFRZSS17on/hErx1Czv6hIZnUdPL3ZQ=";
-            };
-            dontCheck = true;
-          });
+          pkgs-master.roc;
 
         shrink-conflicts =
           rust {
