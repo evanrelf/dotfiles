@@ -15,3 +15,5 @@ unfocused-split-opacity = 1
 cursor-style-blink = false
 shell-integration-features = no-cursor,ssh-env,ssh-terminfo
 macos-titlebar-style = tabs
+
+config-file = ?~/.config/ghostty/local
