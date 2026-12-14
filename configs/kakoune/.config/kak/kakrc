@@ -236,18 +236,6 @@ trim %{
 }
 
 ################################################################################
-# NORMAL
-################################################################################
-
-define-command -docstring "normal: make interface look normal for screen sharing" \
-normal %{
-  colorscheme primer
-  add-highlighter window/number-lines number-lines -hlcursor -separator ' '
-  git hide-diff
-  hook -once window NormalIdle .* %{ try %{ git show-diff } }
-}
-
-################################################################################
 # GIT DIFF
 ################################################################################
 
