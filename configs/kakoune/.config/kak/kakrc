@@ -208,13 +208,6 @@ hook -group lsp-filetype-rust global BufSetOption filetype=rust %{
   }
 }
 
-hook -group lsp-filetype-nix global BufSetOption filetype=nix %{
-  set-option buffer lsp_servers %{
-    [nixd]
-    root_globs = ["flake.nix", ".git"]
-  }
-}
-
 map global "user" "l" ": enter-user-mode lsp<ret>" -docstring "LSP mode"
 map global "object" "d" "<a-;> lsp-diagnostic-object --include-warnings<ret>" -docstring "LSP errors and warnings"
 map global "object" "D" "<a-;> lsp-diagnostic-object<ret>" -docstring "LSP errors"

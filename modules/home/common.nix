@@ -63,7 +63,6 @@ in
       neovim
       nix-direnv
       nix-your-shell
-      nixd
       nixos-rebuild
       nixpkgs-fmt
       pancase
