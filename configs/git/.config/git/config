@@ -86,6 +86,10 @@
   wt = worktree
 [core]
   pager = delta
+# TODO: Once I'm on Delta v0.25.0 or newer, switch to the native light/dark
+# theme support.
+# https://dandavison.github.io/delta/choosing-colors-styles.html
+# https://github.com/dandavison/delta/issues/1678#issuecomment-7886464538
 [delta]
   true-color = always
   color-only = true
