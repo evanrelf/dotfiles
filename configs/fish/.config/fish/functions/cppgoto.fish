@@ -46,6 +46,10 @@ function cppgoto --wraps rg
     )
     if test -n "$match"
         echo "$match"
-        "$EDITOR" "$match"
+        set --local file (echo $match | cut -d ':' -f 1)
+        set --local line (echo $match | cut -d ':' -f 2)
+        set --local column (echo $match | cut -d ':' -f 3)
+        # Assumes `EDITOR=kak`
+        $EDITOR $file +$line:$column
     end
 end
